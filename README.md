@@ -6,7 +6,7 @@
   <p>Agadir, Maroc · Applications web · API REST · Génie logiciel</p>
 
   <a href="https://www.m-bouray.com"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/mohamed-bouray-ab3522372"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/mohamed-bouray-3934482b4/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/mohamedBouray?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories GitHub" /></a>
 </div>
 
@@ -122,11 +122,18 @@ Plateforme éducative intégrant des assistants IA, des modèles de langage et d
 ## Activité GitHub
 
 <div align="center">
-
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohamedBouray&theme=github-compact&hide_border=true"/>
-  
-  <img src="https://streak-stats.demolab.com/?user=mohamedBouray&theme=github-dark-blue&hide_border=true"/>
+  <a href="https://github.com/mohamedBouray">
+    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohamedBouray&amp;theme=github-compact&amp;hide_border=true" alt="Graphique des contributions GitHub" />
+  </a>
+  <a href="https://github.com/mohamedBouray">
+    <img src="https://streak-stats.demolab.com/?user=mohamedBouray&amp;theme=github-dark-blue&amp;hide_border=true" alt="Séries de contributions GitHub" />
+  </a>
 </div>
+
+<p align="center">
+  <a href="https://github.com/mohamedBouray#contribution-graph">Voir mes contributions sur GitHub</a> ·
+  <a href="https://github.com/mohamedBouray?tab=repositories">Explorer mes repositories</a>
+</p>
 
 ## Contact
 
