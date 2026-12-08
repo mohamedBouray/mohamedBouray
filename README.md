@@ -1,147 +1,145 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=210&section=header&text=Mohamed%20BOURAY&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=Software%20Engineering%20%7C%20Full%20Stack%20Development&descSize=16&descAlignY=62" alt="Mohamed Bouray — Software Engineering & Full Stack Development" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,100:2563EB&amp;height=210&amp;section=header&amp;text=Mohamed%20BOURAY&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=40&amp;desc=Software%20Engineering%20%7C%20Full%20Stack%20Development&amp;descSize=16&amp;descAlignY=62" alt="Mohamed BOURAY — Software Engineering & Full Stack Development" />
 
+  <h1>Mohamed BOURAY</h1>
   <h3>Développeur Full Stack Junior · Étudiant en Ingénierie Logicielle</h3>
-  <p>Agadir, Maroc &nbsp; • &nbsp; React, Svelte & Laravel &nbsp; • &nbsp; Applications web & API REST</p>
+  <p>Agadir, Maroc · Applications web · API REST · Génie logiciel</p>
 
-  <a href="https://www.m-bouray.com"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/mohamed-bouray-3934482b4/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/mohamedBouray?tab=repositories"><img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.m-bouray.com"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/mohamed-bouray-ab3522372"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/mohamedBouray?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories GitHub" /></a>
 </div>
 
-## À propos de moi
+## À propos
 
-Étudiant en **Ingénierie Logicielle** au Centre d’Excellence IT de la Faculté des Sciences d’Agadir, je m'intéresse au développement d'applications web complètes, de la conception de la base de données à la réalisation de l'interface utilisateur.
+Passionné par le génie logiciel et le développement Full Stack, je conçois des applications web qui associent interfaces modernes, logique métier structurée et gestion efficace des données.
 
-Je développe principalement avec **React, Laravel et MySQL** et j'élargis mon stack à **Svelte.js** et aux bases de données **NoSQL**. Mes projets académiques me permettent de mettre en pratique la conception d'API REST, l'authentification, la gestion des rôles, la modélisation UML et le travail dans des environnements Docker.
+Mon expérience à travers des projets individuels et collaboratifs porte notamment sur la digitalisation des processus métiers : gestion des ressources humaines, gestion des stocks et gestion de salle de sport. J'utilise principalement **React.js, Laravel, PHP et les bases de données relationnelles**, tout en approfondissant **Svelte.js, TypeScript, Python et les technologies NoSQL**.
 
-Mon objectif est de progresser vers le métier d'ingénieur logiciel en développant des solutions fiables, maintenables et centrées sur les besoins des utilisateurs.
-
-## Parcours académique
-
-| Formation | Établissement |
-| :--- | :--- |
-| Ingénierie Logicielle — S5 (2026–2027) | Centre d’Excellence IT, Faculté des Sciences d’Agadir |
-| Génie Informatique — Bac+2 | École Supérieure de Technologie de Guelmim |
+Issu d'une formation en Génie Informatique à l'EST Guelmim, je souhaite poursuivre mon évolution dans l'ingénierie logicielle, avec une attention particulière à la qualité du code, à la sécurité et à la maintenabilité des applications.
 
 ## Compétences techniques
 
-<div align="center">
+### Langages de programmation
 
-<h3>Langages de programmation</h3>
+<img src="https://skillicons.dev/icons?i=js,ts,php,java,py,c&amp;theme=dark" alt="JavaScript, TypeScript, PHP, Java, Python, C" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,php,java,py,c&amp;theme=dark" />
-  <img src="https://skillicons.dev/icons?i=js,php,java,py,c&amp;theme=light" alt="JavaScript · PHP · Java · Python · C" />
-</picture>
+JavaScript · TypeScript (approfondissement) · PHP · Java · Python · C
 
-<p>JavaScript · PHP · Java · Python · C</p>
+### Frontend
 
-<h3>Développement Frontend</h3>
+<img src="https://skillicons.dev/icons?i=html,css,react,svelte,tailwind,vite&amp;theme=dark" alt="HTML5, CSS3, React, Svelte, Tailwind CSS, Vite" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,react,svelte,tailwind,vite&amp;theme=dark" />
-  <img src="https://skillicons.dev/icons?i=html,css,react,svelte,tailwind,vite&amp;theme=light" alt="HTML5 · CSS3 · React.js · Svelte.js · Tailwind CSS · Vite" />
-</picture>
+HTML5 · CSS3 · React.js · Svelte.js · Tailwind CSS · Vite · React Router · Axios · Responsive Design
 
-<p>HTML5 · CSS3 · React.js · Svelte.js · Tailwind CSS · Vite</p>
+### Backend & API
 
-<h3>Développement Backend</h3>
+<img src="https://skillicons.dev/icons?i=laravel,php,java,py&amp;theme=dark" alt="Laravel, PHP, Java, Python" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=laravel,php,java&amp;theme=dark" />
-  <img src="https://skillicons.dev/icons?i=laravel,php,java&amp;theme=light" alt="Laravel · PHP · Java · API REST · Laravel Sanctum · MVC" />
-</picture>
+Laravel · PHP · API REST · JSON · Eloquent ORM · Laravel Sanctum · Middleware · Authentification · RBAC · Validation des données · Laravel Scheduler
 
-<p>Laravel · PHP · Java · API REST · Laravel Sanctum · MVC</p>
+### Bases de données
 
-<h3>Bases de données SQL & NoSQL</h3>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,sqlite&amp;theme=dark" />
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite&amp;theme=light" alt="MySQL · SQLite · Oracle Database · SQL · NoSQL (notions et exploration)" />
-</picture>
-
-<br />
-<img src="https://img.shields.io/badge/Oracle%20Database-F80000?style=flat-square&amp;logoColor=white" alt="Oracle Database" />
+<img src="https://skillicons.dev/icons?i=mysql,sqlite&amp;theme=dark" alt="MySQL, SQLite" />
+<img src="https://img.shields.io/badge/Oracle%20Database-F80000?style=flat-square" alt="Oracle Database" />
 <img src="https://img.shields.io/badge/NoSQL-334155?style=flat-square" alt="NoSQL" />
 
-<p>MySQL · SQLite · Oracle Database · SQL · NoSQL (notions et exploration)</p>
+MySQL · SQLite · Oracle Database · SQL · Modélisation relationnelle · Migrations · Transactions · Jointures · NoSQL (concepts et apprentissage)
 
-<h3>DevOps & environnement de développement</h3>
+### Outils, environnement & méthodes
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,docker,linux,bash,vscode&amp;theme=dark" />
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,bash,vscode&amp;theme=light" alt="Git · GitHub · Docker · Docker Compose · Linux · Bash · Visual Studio Code" />
-</picture>
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,bash,nodejs,npm,vscode,figma&amp;theme=dark" alt="Git, GitHub, Docker, Linux, Bash, Node.js, npm, VS Code, Figma" />
 
-<p>Git · GitHub · Docker · Docker Compose · Linux · Bash · Visual Studio Code</p>
+Git · GitHub · Docker · Docker Compose · Linux · Bash · Node.js/npm (outillage frontend) · Composer · VS Code · Figma · Jira · Agile/Scrum
 
-<h3>CMS & systèmes embarqués</h3>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=wordpress,arduino&amp;theme=dark" />
-  <img src="https://skillicons.dev/icons?i=wordpress,arduino&amp;theme=light" alt="WordPress · Laragon · Arduino (projets académiques)" />
-</picture>
-
-<p>WordPress · Laragon · Arduino (projets académiques)</p>
-
-</div>
-
-### Architecture, méthodes & fondamentaux
+### Génie logiciel & fondamentaux
 
 | Domaine | Compétences |
 | :--- | :--- |
-| **Génie logiciel** | Algorithmique, structures de données, POO, UML, architecture MVC, conception logicielle |
-| **Développement web** | Applications Full Stack, API REST, CRUD, interfaces responsive, intégration frontend/backend |
-| **Sécurité applicative** | Authentification, Laravel Sanctum, gestion des rôles et permissions, validation des données |
-| **Gestion des données** | Modélisation relationnelle, SQL, jointures, migrations, ORM Eloquent, concepts NoSQL |
-| **Systèmes & réseaux** | Linux, programmation C/POSIX, processus et threads, TCP/IP, adressage IP, Cisco Packet Tracer |
-| **Qualité logicielle** | Débogage, tests d'API, gestion de versions, documentation technique |
+| Conception | Algorithmique, structures de données, POO, UML, MVC, architecture frontend/backend |
+| Développement | CRUD, SPA, intégration d'API, logique métier, interfaces responsive |
+| Sécurité | Authentification, autorisation, rôles et permissions, validation des entrées |
+| Qualité | Tests unitaires et fonctionnels, débogage, audits de dépendances, documentation |
+| Systèmes & réseaux | Linux, C/POSIX, processus, threads, TCP/IP, adressage IP (formation) |
+| Exploration | NoSQL, TypeScript, Svelte, intégration d'IA et applications open source |
 
-*Compétences mises en pratique dans mes projets et ma formation, avec certains domaines en cours d'approfondissement.*
+*Ce stack rassemble des technologies pratiquées dans mes projets, des acquis académiques et des domaines en cours d'approfondissement.*
 
 ## Projets sélectionnés
 
-| Projet | Présentation | Technologies |
-| :--- | :--- | :--- |
-| [**Gestion de salle de sport**](https://github.com/mohamedBouray/Gestion-Salle-de-Sport-) | Projet individuel : gestion des adhérents, coachs, abonnements, cours, réservations et présences. | React, Laravel, MySQL, Docker, Tailwind CSS |
-| [**OPTIZARH**](https://github.com/mohamedBouray/OPTIZARH) | Projet collaboratif de digitalisation des processus RH pour le secteur public marocain. | React, Laravel, SQLite, Tailwind CSS |
-| [**Réservation de billets de bus**](https://github.com/Sybous-mohamed/R-servation-Billets-Bus) | Projet collaboratif en cours : gestion des trajets, arrêts, bus, disponibilités et parcours de réservation. | React, Laravel, MySQL, Docker |
+### [Gestion de salle de sport](https://github.com/mohamedBouray/Gestion-Salle-de-Sport-)
+
+**Projet individuel — Application Full Stack**
+
+Plateforme de gestion d'une salle de sport avec trois espaces : administrateur, coach et adhérent. Elle couvre les abonnements, les cours, les réservations, les présences et les paiements simulés.
+
+- API REST, authentification Sanctum et règles métier pour les réservations.
+- Interface React, tâches planifiées et environnement Docker avec base de tests isolée.
+
+`React.js` `Laravel` `MySQL` `Tailwind CSS` `Vite` `Docker` `Sanctum`
+
+### [OPTIZARH](https://github.com/mohamedBouray/OPTIZARH)
+
+**Projet collaboratif — Développement Full Stack · OPTIZAWORKS**
+
+Plateforme RH destinée au secteur public marocain, conçue pour centraliser les dossiers des employés, les salaires, les congés, les demandes et les documents administratifs.
+
+- Architecture frontend/backend découplée et tableaux de bord métier.
+- Gestion des accès par rôles et intégration d'une API REST.
+
+`React.js` `Laravel` `SQLite` `Tailwind CSS` `Axios` `Sanctum` `RBAC`
+
+### [Stock Manager](https://github.com/mohamedBouray/stock-manager)
+
+**Projet collaboratif — Développement Full Stack · Dépôt forké**
+
+Solution de gestion des stocks destinée à l'ISTAHT de Tanger, couvrant les articles, les mouvements d'entrée et de sortie, les inventaires et les approvisionnements.
+
+- Suivi des quantités, alertes de stock et gestion des codes-barres.
+- Rapports PDF/Excel, traçabilité des mouvements et gestion des habilitations.
+
+`React.js` `Laravel` `SQLite` `Tailwind CSS` `API REST` `Eloquent`
+
+### [Open Tutor AI — Community Edition](https://github.com/mohamedBouray/open-tutor-ai-CE)
+
+**Projet open source — Fork de [TarekAi/open-tutor-ai-CE](https://github.com/TarekAi/open-tutor-ai-CE)**
+
+Plateforme éducative intégrant des assistants IA, des modèles de langage et des ressources pédagogiques. Ce dépôt illustre mon intérêt pour les architectures web modernes et les applications d'intelligence artificielle open source.
+
+`Svelte` `TypeScript` `Python` `Tailwind CSS` `Docker` `LLM` `RAG`
 
 <div align="center">
-  <a href="https://github.com/mohamedBouray?tab=repositories"><strong>Explorer mes repositories →</strong></a>
+  <a href="https://github.com/mohamedBouray?tab=repositories"><strong>Explorer tous mes dépôts sur GitHub</strong></a>
 </div>
 
-## En cours d'apprentissage
+## Objectifs & veille technologique
 
-- Approfondissement de l'architecture logicielle et des bonnes pratiques de développement.
-- Conception d'API REST, sécurité applicative et tests automatisés.
-- Programmation orientée objet en Java et programmation système en C.
-- Approfondissement de Svelte.js, des bases NoSQL et des architectures Full Stack.
-- Développement et documentation de projets Full Stack.
+- Développer des applications Full Stack fiables, modulaires et maintenables.
+- Approfondir la conception logicielle, les tests automatisés et la sécurité des API.
+- Élargir mes compétences en Svelte, TypeScript, NoSQL et intégration de solutions IA.
+- Participer à des projets collaboratifs et découvrir l'écosystème open source.
 
 ## Activité GitHub
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mohamedBouray&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark&amp;locale=fr" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=mohamedBouray&amp;show_icons=true&amp;hide_border=true&amp;theme=default&amp;locale=fr" alt="Statistiques GitHub" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mohamedBouray&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=mohamedBouray&amp;show_icons=true&amp;hide_border=true&amp;theme=default" alt="Statistiques GitHub" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedBouray&amp;layout=compact&amp;hide_border=true&amp;theme=github_dark&amp;locale=fr" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedBouray&amp;layout=compact&amp;hide_border=true&amp;theme=default&amp;locale=fr" alt="Langages les plus utilisés dans mes dépôts publics" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedBouray&amp;layout=compact&amp;hide_border=true&amp;theme=github_dark" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedBouray&amp;layout=compact&amp;hide_border=true&amp;theme=default" alt="Langages des dépôts publics" />
   </picture>
 </div>
 
-## Restons en contact
+## Contact
 
-Ouvert aux échanges techniques, aux collaborations et aux opportunités permettant de développer mes compétences en ingénierie logicielle.
+Ouvert aux collaborations, aux échanges techniques et aux opportunités en développement logiciel.
 
 <div align="center">
   <a href="https://www.m-bouray.com">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/mohamed-bouray-3934482b4/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://github.com/mohamedBouray">GitHub</a>
   <br /><br />
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=85&section=footer" alt="" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,100:2563EB&amp;height=85&amp;section=footer" alt="" />
 </div>
