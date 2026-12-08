@@ -122,14 +122,11 @@ Plateforme éducative intégrant des assistants IA, des modèles de langage et d
 ## Activité GitHub
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mohamedBouray&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=mohamedBouray&amp;show_icons=true&amp;hide_border=true&amp;theme=default" alt="Statistiques GitHub" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedBouray&amp;layout=compact&amp;hide_border=true&amp;theme=github_dark" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedBouray&amp;layout=compact&amp;hide_border=true&amp;theme=default" alt="Langages des dépôts publics" />
-  </picture>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohamedBouray&theme=github-compact&hide_border=true"/>
+
+<img src="https://streak-stats.demolab.com/?user=mohamedBouray&theme=github-dark-blue&hide_border=true"/>
+
 </div>
 
 ## Contact
